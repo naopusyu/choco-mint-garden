@@ -600,5 +600,12 @@
         "title": "HaskellをインストールしてHello Worldを出してみた",
         "source": "Zenn",
         "url": "https://zenn.dev/kaonavi/articles/b70fbdcb5df252"
+    },
+    {
+        "date": "2026.12.04",
+        "type": "article",
+        "title": "Laravelのソースコードを読んでいたらgotoを見つけた",
+        "source": "Zenn",
+        "url": "https://zenn.dev/kaonavi/articles/393308d8a7bf5b"
     }
 ]
