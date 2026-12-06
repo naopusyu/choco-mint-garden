@@ -43,5 +43,23 @@
     "source": "Adventar",
     "url": "https://adventar.org/calendars/12514",
     "featured": false
+  },
+  {
+    "date": "2026.12.01",
+    "type": "advent",
+    "title": "1人で技術的な何かを書き続ける Advent Calendar 2026",
+    "desc": "1人アドベントカレンダーです",
+    "source": "Qiita",
+    "url": "https://qiita.com/advent-calendar/2026/naopusyu",
+    "featured": false
+  },
+  {
+    "date": "2026.12.01",
+    "type": "advent",
+    "title": "1人で何かを書き続ける Advent Calendar 2026",
+    "desc": "1人アドベントカレンダーです",
+    "source": "Adventar",
+    "url": "https://adventar.org/calendars/12963",
+    "featured": false
   }
 ] 
