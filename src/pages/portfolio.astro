@@ -6,9 +6,10 @@ import links from '../data/links.json'
 import zenn     from '../data/zenn.json'
 import note     from '../data/note.json'
 import sizu     from '../data/sizu.json'
+import qiita    from '../data/qiita.json'
 import works    from '../data/works.json'
 
-const activities = [...zenn, ...note, ...sizu, ...works]
+const activities = [...zenn, ...note, ...sizu, ...qiita, ...works]
   .sort((a, b) => b.date.localeCompare(a.date)) // 日付降順
 
 const years = [...new Set(activities.map(o => o.date.slice(0, 4)))].sort().reverse()
