@@ -133,6 +133,7 @@ section:nth-child(4) { animation-delay: 0.3s; }
 .badge-writing   { background: rgba(160,100,50,0.08); color: #7A4E2A; border: 0.5px solid rgba(160,100,50,0.2); }
 .badge-interview { background: rgba(100,80,160,0.10); color: #5A3FA0; border: 0.5px solid rgba(100,80,160,0.25); }
 .badge-advent    { background: rgba(176,58,74,0.10); color: #B03A4A; border: 0.5px solid rgba(176,58,74,0.30); }
+.badge-project   { background: rgba(45,100,170,0.10); color: #28588F; border: 0.5px solid rgba(45,100,170,0.30); }
 
 /* ACTIVITY — 年表形式 */
 .year-block { margin-bottom: 40px; }
