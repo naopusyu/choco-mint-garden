@@ -71,11 +71,12 @@ section:nth-child(4) { animation-delay: 0.3s; }
 .section-label { color: var(--mint-text); font-size: 10px; letter-spacing: 0.2em; margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
 .section-label::after { content: ''; flex: 1; height: 0.5px; background: var(--mint-border); }
 
-/* LINKS カテゴリ別 */
-.links-categories { display: flex; flex-direction: column; gap: 12px; }
-.link-row { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: 16px; }
-.link-category { font-size: 9px; letter-spacing: 0.15em; color: var(--mint-text); text-align: right; flex-shrink: 0; }
-.link-row-items { display: flex; flex-wrap: wrap; gap: 8px; }
+/* LINKS */
+.links-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
 .link-chip {
   background: var(--choco-mid);
   border: 0.5px solid var(--mint-border);
