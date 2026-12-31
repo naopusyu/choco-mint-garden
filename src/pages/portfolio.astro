@@ -26,6 +26,8 @@ const badgeLabel: Record<string, string> = {
   project: '個人開発',
 }
 
+const getBadgeLabel = (type: string) => Object.hasOwn(badgeLabel, type) ? badgeLabel[type] : type
+
 const featured = works.filter(o => o.featured)
   .sort((a, b) => b.date.localeCompare(a.date)) // 日付降順
 ---
@@ -72,7 +74,7 @@ const featured = works.filter(o => o.featured)
   {featured.map(w => (
     <a class="work-item" href={w.url} target="_blank" rel="noopener">
       <div>
-        <p class={`work-type work-type-${w.type}`}>{badgeLabel[w.type]}</p>
+        <p class={`work-type work-type-${w.type}`}>{getBadgeLabel(w.type)}</p>
         <p class="work-title">{w.title}</p>
         <p class="work-desc">{w.desc}</p>
       </div>
@@ -88,7 +90,7 @@ const featured = works.filter(o => o.featured)
   {picks.map(pick => (
     <a class="picks-item" href={pick.url} target="_blank" rel="noopener">
       <div class="picks-meta">
-        <span class={`badge badge-${pick.type}`}>{badgeLabel[pick.type]}</span>
+        <span class={`badge badge-${pick.type}`}>{getBadgeLabel(pick.type)}</span>
         <span class="picks-source">{pick.source}</span>
       </div>
       <span class="picks-arrow" aria-hidden="true">↗</span>
