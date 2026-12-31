@@ -75,7 +75,7 @@ section:nth-child(4) { animation-delay: 0.3s; }
 .link-row { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: 16px; }
 .link-category { font-size: 9px; letter-spacing: 0.15em; color: var(--text-dim); text-align: right; flex-shrink: 0; }
 .link-row-items { display: flex; flex-wrap: wrap; gap: 8px; }
-.link-1 {
+.link-chip {
   background: var(--choco-mid);
   border: 0.5px solid var(--mint-border);
   border-left: 3px solid var(--mint);
@@ -87,7 +87,7 @@ section:nth-child(4) { animation-delay: 0.3s; }
   white-space: nowrap;
   transition: background 0.15s, color 0.15s;
 }
-.link-1:hover { background: var(--choco-light); color: var(--text); }
+.link-chip:hover { background: var(--choco-light); color: var(--text); }
 
 /* WORKS */
 .works-list { display: flex; flex-direction: column; gap: 12px; }
