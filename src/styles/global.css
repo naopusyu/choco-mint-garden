@@ -120,9 +120,6 @@ section:nth-child(4) { animation-delay: 0.3s; }
   border-radius: 20px; 
   white-space: nowrap; 
   flex-shrink: 0;
-  grid-row: 1;
-  grid-column: 2;
-  justify-self: start;
 }
 .badge-article   { background: rgba(45,191,126,0.15); color: var(--mint-dim); border: 0.5px solid rgba(45,191,126,0.35); }
 .badge-talk      { background: rgba(160,100,50,0.12); color: #7A4E2A; border: 0.5px solid rgba(160,100,50,0.3); }
