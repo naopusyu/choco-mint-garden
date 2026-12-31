@@ -135,63 +135,23 @@ section:nth-child(4) { animation-delay: 0.3s; }
 .badge-advent    { background: rgba(176,58,74,0.10); color: #B03A4A; border: 0.5px solid rgba(176,58,74,0.30); }
 .badge-project   { background: rgba(45,100,170,0.10); color: #28588F; border: 0.5px solid rgba(45,100,170,0.30); }
 
-/* PICKS — 年表形式 */
-.year-block { margin-bottom: 40px; }
-.year-tabs {
-  display: flex;
-  gap: 8px;
-  margin-bottom: 24px;
-  flex-wrap: wrap;
-}
-.year-tab {
-  background: var(--choco-mid);
-  border: 0.5px solid var(--mint-border);
-  border-radius: 20px;
-  padding: 4px 16px;
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  color: var(--text-dim);
-  cursor: pointer;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
-}
-.year-tab.active {
-  background: var(--mint);
-  border-color: var(--mint);
-  color: #fff;
-}
-.year-tab:hover:not(.active) {
-  background: var(--choco-light);
-  color: var(--text);
-}
-.year-block { display: none; }
-.year-block.active { display: block; }
-
+/* PICKS */
 .picks-item {
   border-bottom: 0.5px solid var(--mint-border);
   padding: 13px 0;
   text-decoration: none;
   display: grid;
-  grid-template-columns: 90px 1fr;
-  grid-template-rows: auto auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  gap: 2px 12px;
+  gap: 12px;
   transition: padding-left 0.15s;
 }
 .picks-item:first-child { border-top: 0.5px solid var(--mint-border); }
 .picks-item:hover { padding-left: 8px; }
-.picks-date {
-  color: var(--text-dim);
-  font-size: 11px;
-  white-space: nowrap;
-  grid-row: 1 / 3;
-  grid-column: 1;
-}
 .picks-meta {
   display: flex;
   align-items: center;
   gap: 8px;
-  grid-row: 1;
-  grid-column: 2;
   min-width: 0;
 }
 .picks-title {
@@ -199,8 +159,7 @@ section:nth-child(4) { animation-delay: 0.3s; }
   font-size: 13px;
   line-height: 1.4;
   transition: color 0.15s;
-  grid-row: 2;
-  grid-column: 2;
+  min-width: 0;
 }
 .picks-item:hover .picks-title { color: var(--text); }
 .picks-source {
@@ -210,6 +169,17 @@ section:nth-child(4) { animation-delay: 0.3s; }
   white-space: nowrap;
   flex-shrink: 0;
   align-self: center;
+}
+
+.picks-arrow {
+  color: var(--text-dim);
+  font-size: 14px;
+  transition: color 0.15s, transform 0.15s;
+}
+.picks-item:hover .picks-arrow,
+.picks-item:focus-visible .picks-arrow {
+  color: var(--mint);
+  transform: translate(2px, -2px);
 }
 
 /* FOOTER */
@@ -228,8 +198,7 @@ footer {
 
 @media (max-width: 480px) {
   .wrap { padding: 48px 20px 80px; }
-  .picks-item { grid-template-columns: 70px 1fr; }
-  .picks-meta { gap: 6px; flex-wrap: wrap; align-items: flex-start; }
+  .picks-meta { gap: 6px; }
 }
 
 /* TOP */

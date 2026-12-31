@@ -3,16 +3,19 @@ import '../styles/global.css'
 
 import links from '../data/links.json'
 
-import zenn     from '../data/zenn.json'
-import note     from '../data/note.json'
-import sizu     from '../data/sizu.json'
-import qiita    from '../data/qiita.json'
 import works    from '../data/works.json'
 
-const activities = [...zenn, ...note, ...sizu, ...qiita, ...works]
-  .sort((a, b) => b.date.localeCompare(a.date)) // 日付降順
-
-const years = [...new Set(activities.map(o => o.date.slice(0, 4)))].sort().reverse()
+const picks = [
+  { type: 'article', source: 'しずかなインターネット', title: '個人サイトで使った技術の話', url: 'https://sizu.me/naopusyu/posts/1n61vdbknoi4' },
+  { type: 'article', source: 'Zenn', title: 'PHPのバージョンを上げるためにやってきたこと', url: 'https://zenn.dev/naopusyu/articles/0ce899efb98f36' },
+  { type: 'article', source: 'Zenn', title: 'PHP_CodeSnifferを使い倒すためにカスタムルールを作ってみた', url: 'https://zenn.dev/naopusyu/articles/57764947432c50' },
+  { type: 'article', source: 'Qiita', title: '改めて理解するPHPのEnum', url: 'https://qiita.com/naopusyu/items/9c81e889a5b24a96d24d' },
+  { type: 'article', source: 'Qiita', title: 'PHP 8.1から8.6までのreadonlyの進化の歴史', url: 'https://qiita.com/naopusyu/items/38617efe0f80f6adc1bf' },
+  { type: 'talk', source: 'ドクセル', title: '技術記事を書いたらLaravelにコントリビュートできた話', url: 'https://www.docswell.com/s/naopusyu/Z7VX9D-laravel-contribute' },
+  { type: 'article', source: 'note', title: 'イベントの不参加レポートは私のアイデンティティ', url: 'https://note.com/naopusyu/n/nc248da4e9d71' },
+  { type: 'article', source: 'note', title: 'あなたのアウトプットのキッカケ、何ですか？', url: 'https://note.com/naopusyu/n/nd7d452aa5b68' },
+  { type: 'article', source: 'note', title: '記事を書くために実践している4つのこと', url: 'https://note.com/naopusyu/n/n3e3333528a0a' },
+]
 
 const badgeLabel: Record<string, string> = {
   article: '記事',
@@ -81,33 +84,19 @@ const featured = works.filter(o => o.featured)
 
 <section>
   <p class="section-label">PICKS</p>
-  <div class="year-tabs">
-    {years.map((year, i) => (
-      <button class={`year-tab ${i === 0 ? 'active' : ''}`} data-year={year}>
-        {year}
-      </button>
-    ))}
-  </div>
-
-  {years.map((year, i) => (
-    <div class={`year-block ${i === 0 ? 'active' : ''}`} data-block={year}>
-      <div class="year-activities">
-        {activities
-          .filter(a => a.date.startsWith(year))
-          .map(a => (
-            <a class="picks-item" href={a.url} target="_blank" rel="noopener">
-              <span class="picks-date">{a.date}</span>
-              <div class="picks-meta">
-                <span class={`badge badge-${a.type}`}>{badgeLabel[a.type]}</span>
-                <span class="picks-source">{a.source}</span>
-              </div>
-              <span class="picks-title">{a.title}</span>
-            </a>
-          ))
-        }
+  <div class="picks-list">
+  {picks.map(pick => (
+    <a class="picks-item" href={pick.url} target="_blank" rel="noopener">
+      <div class="picks-meta">
+        <span class={`badge badge-${pick.type}`}>{badgeLabel[pick.type]}</span>
+        <span class="picks-source">{pick.source}</span>
+        <span class="picks-title">{pick.title}</span>
       </div>
-    </div>
-  ))}
+      <span class="picks-arrow" aria-hidden="true">↗</span>
+    </a>
+  ))
+  }
+  </div>
 </section>
 
 <section>
@@ -133,20 +122,6 @@ const featured = works.filter(o => o.featured)
 </footer>
 
 </div>
-
-<script>
-  const tabs = document.querySelectorAll('.year-tab')
-  const blocks = document.querySelectorAll('.year-block')
-
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      tabs.forEach(t => t.classList.remove('active'))
-      blocks.forEach(b => b.classList.remove('active'))
-      tab.classList.add('active')
-      document.querySelector(`[data-block="${tab.dataset.year}"]`).classList.add('active')
-    })
-  })
-</script>
 
 </body>
 </html>
