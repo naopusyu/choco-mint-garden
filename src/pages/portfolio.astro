@@ -80,7 +80,7 @@ const featured = works.filter(o => o.featured)
 </section>
 
 <section>
-  <p class="section-label">ACTIVITY</p>
+  <p class="section-label">PICKS</p>
   <div class="year-tabs">
     {years.map((year, i) => (
       <button class={`year-tab ${i === 0 ? 'active' : ''}`} data-year={year}>
@@ -95,13 +95,13 @@ const featured = works.filter(o => o.featured)
         {activities
           .filter(a => a.date.startsWith(year))
           .map(a => (
-            <a class="activity-item" href={a.url} target="_blank" rel="noopener">
-              <span class="activity-date">{a.date}</span>
-              <div class="activity-meta">
+            <a class="picks-item" href={a.url} target="_blank" rel="noopener">
+              <span class="picks-date">{a.date}</span>
+              <div class="picks-meta">
                 <span class={`badge badge-${a.type}`}>{badgeLabel[a.type]}</span>
-                <span class="activity-source">{a.source}</span>
+                <span class="picks-source">{a.source}</span>
               </div>
-              <span class="activity-title">{a.title}</span>
+              <span class="picks-title">{a.title}</span>
             </a>
           ))
         }
