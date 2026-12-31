@@ -143,7 +143,7 @@ section:nth-child(4) { animation-delay: 0.3s; }
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  gap: 12px;
+  gap: 4px 12px;
   transition: padding-left 0.15s;
 }
 .picks-item:first-child { border-top: 0.5px solid var(--mint-border); }
@@ -155,6 +155,7 @@ section:nth-child(4) { animation-delay: 0.3s; }
   min-width: 0;
 }
 .picks-title {
+  grid-column: 1 / -1;
   color: var(--text-muted);
   font-size: 13px;
   line-height: 1.4;

@@ -90,9 +90,9 @@ const featured = works.filter(o => o.featured)
       <div class="picks-meta">
         <span class={`badge badge-${pick.type}`}>{badgeLabel[pick.type]}</span>
         <span class="picks-source">{pick.source}</span>
-        <span class="picks-title">{pick.title}</span>
       </div>
       <span class="picks-arrow" aria-hidden="true">↗</span>
+      <span class="picks-title">{pick.title}</span>
     </a>
   ))
   }
