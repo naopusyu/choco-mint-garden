@@ -46,6 +46,7 @@ const featured = works.filter(o => o.featured)
 <div class="wrap">
 
 <header class="header">
+  <a class="nav-back" href="/">Choco Mint Garden</a>
   <p class="header-tag">PORTFOLIO</p>
   <div class="header-name-row">
     <img class="profile-img" src="/icon.png" alt="Sunao Yada">
@@ -53,31 +54,14 @@ const featured = works.filter(o => o.featured)
       <h1 class="name">矢田 直（Sunao Yada）</h1>
       <p class="handle">なお (@naopusyu) </p>
       <p class="bio">🍫チョコミント🌿が好きなエンジニア</p>
-      <div class="meta-tags">
-        <span class="tag">PHP</span>
-        <span class="tag">Laravel</span>
+      <p class="bio">PHP・Laravelをよく書いています</p>
+      <div class="header-links">
+        <a class="header-link" href="https://x.com/naopusyu" target="_blank" rel="noopener">X</a>
+        <a class="header-link" href="https://github.com/naopusyu" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </div>
 </header>
-
-<section>
-  <p class="section-label">LINKS</p>
-  <div class="links-categories">
-    {links.map(group => (
-      <div class="link-row">
-        <span class="link-category">{group.category}</span>
-        <div class="link-row-items">
-          {group.items.map(item => (
-            <a class="link-1" href={item.url} target="_blank" rel="noopener">
-              {item.label}
-            </a>
-          ))}
-        </div>
-      </div>
-    ))}
-  </div>
-</section>
 
 <section>
   <p class="section-label">WORKS</p>
@@ -124,6 +108,24 @@ const featured = works.filter(o => o.featured)
       </div>
     </div>
   ))}
+</section>
+
+<section>
+  <p class="section-label">LINKS</p>
+  <div class="links-categories">
+    {links.map(group => (
+      <div class="link-row">
+        <span class="link-category">{group.category}</span>
+        <div class="link-row-items">
+          {group.items.map(item => (
+            <a class="link-1" href={item.url} target="_blank" rel="noopener">
+              {item.label}
+            </a>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
 </section>
 
 <footer>
