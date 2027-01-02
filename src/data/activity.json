@@ -1,1 +1,1539 @@
-[]
+[
+  {
+    "date": "2026.12.31",
+    "type": "article",
+    "title": "2026年の振り返り",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nde28b46aa0bd"
+  },
+  {
+    "date": "2026.12.25",
+    "type": "article",
+    "title": "Webページにチョコミントを降らせるChrome拡張を作った",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/387d1f5592f7b46f5503"
+  },
+  {
+    "date": "2026.12.24",
+    "type": "article",
+    "title": "C#でチョコミント色のQRコードを生成するツールを作った",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/bcb9bda7f64a03eeb78f"
+  },
+  {
+    "date": "2026.12.24",
+    "type": "article",
+    "title": "私はいつ記事を書いているのか",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nfed55f54fad0"
+  },
+  {
+    "date": "2026.12.23",
+    "type": "article",
+    "title": "2027年にやってみたいことはありますか？",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nf5e8d36545aa"
+  },
+  {
+    "date": "2026.12.23",
+    "type": "article",
+    "title": "PHPの非対称可視性とプロパティフックの違い",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/4cf0f8cad10e2c7a16a7"
+  },
+  {
+    "date": "2026.12.22",
+    "type": "article",
+    "title": "PHP 8.1から8.6までのreadonlyの進化の歴史",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/38617efe0f80f6adc1bf"
+  },
+  {
+    "date": "2026.12.21",
+    "type": "project",
+    "title": "choco-mint-qrcode",
+    "source": "GitHub",
+    "url": "https://github.com/naopusyu/choco-mint-qrcode"
+  },
+  {
+    "date": "2026.12.21",
+    "type": "article",
+    "title": "ターミナル環境の再構築、その後",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/b1h7448nm8uz"
+  },
+  {
+    "date": "2026.12.21",
+    "type": "article",
+    "title": "PIE（PHP Installer for Extensions）はいったいなんなのか",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/2347edf35dd457ef9302"
+  },
+  {
+    "date": "2026.12.20",
+    "type": "article",
+    "title": "PHPのインターフェイスにプロパティを定義できることを知った",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/534177ae0359a79a243b"
+  },
+  {
+    "date": "2026.12.20",
+    "type": "project",
+    "title": "Choco Mint Rain",
+    "desc": "開いているWebページに、ワンクリックでチョコミントを降らせるChrome拡張機能",
+    "source": "GitHub",
+    "url": "https://github.com/naopusyu/choco-mint-rain",
+    "featured": true
+  },
+  {
+    "date": "2026.12.19",
+    "type": "article",
+    "title": "ReflectionのsetAccessible()はもう必要ない、Rectorで削除する",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/70dcbb2ad424b3856be4"
+  },
+  {
+    "date": "2026.12.19",
+    "type": "article",
+    "title": "イベントの不参加レポートは私のアイデンティティ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nc248da4e9d71"
+  },
+  {
+    "date": "2026.12.18",
+    "type": "article",
+    "title": "PHPの戻り値型に false・true・null を指定できるのはいつから？",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/54b6a94afd1a7439bdfb"
+  },
+  {
+    "date": "2026.12.17",
+    "type": "article",
+    "title": "Laravelのmake()とbuild()は何が違うのか",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/e3b14daf49b4b9a53837"
+  },
+  {
+    "date": "2026.12.16",
+    "type": "article",
+    "title": "2026年 読んだ本、積んだ本",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n7a998cc595c5"
+  },
+  {
+    "date": "2026.12.16",
+    "type": "article",
+    "title": "PHPStanの--fixオプションを試してみた",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/42c420272c50119a4eed"
+  },
+  {
+    "date": "2026.12.15",
+    "type": "article",
+    "title": "PHPUnitで非推奨になった機能の詳細を確認する",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/4df8f60b3bc81d26aac5"
+  },
+  {
+    "date": "2026.12.14",
+    "type": "article",
+    "title": "Composer 2.11でPSR-4違反時にコマンドを異常終了させる設定が追加された",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/41c1281d36afbf0773de"
+  },
+  {
+    "date": "2026.12.13",
+    "type": "article",
+    "title": "PHPStanとPestで型カバレッジを計測してみる",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/1df4955db220fedf0bb5"
+  },
+  {
+    "date": "2026.12.12",
+    "type": "article",
+    "title": "Laravelでクエリとトランザクションの実行時間を監視する",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/a86d1e8ae6fb2e957e65"
+  },
+  {
+    "date": "2026.12.12",
+    "type": "article",
+    "title": "あなたのアウトプットのキッカケ、何ですか？",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nd7d452aa5b68"
+  },
+  {
+    "date": "2026.12.11",
+    "type": "article",
+    "title": "Composer 2.11で追加されたauditコマンドの--directオプションを使ってみる",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/004e4cfc39091a4722cb"
+  },
+  {
+    "date": "2026.12.10",
+    "type": "article",
+    "title": "git reflogを使って消えたコミットを復元する",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/efa48b10c2af96bf2b64"
+  },
+  {
+    "date": "2026.12.09",
+    "type": "article",
+    "title": "Flociを使ってPHPからS3のファイル操作を行ってみる",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/408e3e1e636739f5e064"
+  },
+  {
+    "date": "2026.12.08",
+    "type": "article",
+    "title": "改めて理解するPHPのEnum",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/9c81e889a5b24a96d24d"
+  },
+  {
+    "date": "2026.12.08",
+    "type": "article",
+    "title": "個人サイトで使った技術の話",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/1n61vdbknoi4"
+  },
+  {
+    "date": "2026.12.07",
+    "type": "article",
+    "title": "C#をインストールしてHello Worldを出してみた",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/2c024c94630d26c9d737"
+  },
+  {
+    "date": "2026.12.06",
+    "type": "article",
+    "title": "GitLab CIでGit cloneをスキップする方法",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/295ae88f0566f1e266e6"
+  },
+  {
+    "date": "2026.12.05",
+    "type": "article",
+    "title": "git worktreeの使い方を試してみる",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/4eb8bde998f18526fabf"
+  },
+  {
+    "date": "2026.12.04",
+    "type": "article",
+    "title": "Laravelのソースコードを読んでいたらgotoを見つけた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/393308d8a7bf5b"
+  },
+  {
+    "date": "2026.12.04",
+    "type": "article",
+    "title": "GitHubからパッチファイルを取得して適用する方法",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/6dc53fc4768c0eb150d4"
+  },
+  {
+    "date": "2026.12.03",
+    "type": "article",
+    "title": "Composerの設定ファイルは切り替えられるらしいので試してみた",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/03f51ac78e01a76b5bee"
+  },
+  {
+    "date": "2026.12.02",
+    "type": "article",
+    "title": "GitLab CIのtriggerを使って別のパイプラインを起動してみる",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/36e680aeaf049f4fe041"
+  },
+  {
+    "date": "2026.12.01",
+    "type": "advent",
+    "title": "1人で何かを書き続ける Advent Calendar 2026",
+    "desc": "1人アドベントカレンダーです",
+    "source": "Adventar",
+    "url": "https://adventar.org/calendars/12963",
+    "featured": false
+  },
+  {
+    "date": "2026.12.01",
+    "type": "advent",
+    "title": "1人で技術的な何かを書き続ける Advent Calendar 2026",
+    "desc": "1人アドベントカレンダーです",
+    "source": "Qiita",
+    "url": "https://qiita.com/advent-calendar/2026/naopusyu",
+    "featured": false
+  },
+  {
+    "date": "2026.12.01",
+    "type": "article",
+    "title": "Qiitaの記事をGitHubで管理する",
+    "source": "Qiita",
+    "url": "https://qiita.com/naopusyu/items/96532b6da344e6f9f9b0"
+  },
+  {
+    "date": "2026.11.29",
+    "type": "article",
+    "title": "長い文章を書くより、3行くらいがちょうどいい",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n58a6023e14f3"
+  },
+  {
+    "date": "2026.11.17",
+    "type": "article",
+    "title": "HaskellをインストールしてHello Worldを出してみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/b70fbdcb5df252"
+  },
+  {
+    "date": "2026.10.31",
+    "type": "article",
+    "title": "書くことがないので、書くことについて考える",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n68d14cbe9e7a"
+  },
+  {
+    "date": "2026.10.30",
+    "type": "article",
+    "title": "Composerのdump-autoloadは--no-devの指定をどう判断しているのか",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/b407bdca4e4ce9"
+  },
+  {
+    "date": "2026.09.30",
+    "type": "article",
+    "title": "Git 2.56.0で追加された git branch --delete-merged を試す",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/69c881da8fa1d6"
+  },
+  {
+    "date": "2026.09.27",
+    "type": "article",
+    "title": "Platform Engineering Kaigi 2026に参加してきたよ #PEK2026",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n96888abe4635"
+  },
+  {
+    "date": "2026.08.30",
+    "type": "article",
+    "title": "Laravelの`request()`はいつContainerに登録されるのか",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/78b3b8a18b125b"
+  },
+  {
+    "date": "2026.08.30",
+    "type": "article",
+    "title": "しれっとポートフォリオサイトを作りました",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n8a366be9d76b"
+  },
+  {
+    "date": "2026.08.30",
+    "type": "article",
+    "title": "Tachikawa.any #2 に参加してきたよ #tachikawaany",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/16zvkdax0e9d"
+  },
+  {
+    "date": "2026.07.27",
+    "type": "article",
+    "title": "Laravel Model::shouldBeStrict() をもう少しだけ踏み込んだ使い方をする",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/35c764d886230b"
+  },
+  {
+    "date": "2026.07.26",
+    "type": "article",
+    "title": "大吉祥寺.pm 2026 に参加してきたよ #kichijojipm",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n953d869fc01e"
+  },
+  {
+    "date": "2026.06.30",
+    "type": "article",
+    "title": "Laravel Model::shouldBeStrict() で何をやっているのか",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/371afde869697b"
+  },
+  {
+    "date": "2026.06.30",
+    "type": "article",
+    "title": "プロダクトヒストリーカンファレンス2026に参加してきたよ #プロヒス2026",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nabd0a3006480"
+  },
+  {
+    "date": "2026.06.07",
+    "type": "article",
+    "title": "フロントエンド・PHPカンファレンス北海道2026にオンラインで参加した #frontend_phpcon_do",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/t05k3v2osb53"
+  },
+  {
+    "date": "2026.05.30",
+    "type": "article",
+    "title": "Laravel Live Japan に参加してきたよ #LaravelLiveJP #inspired",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nb6c91bf7e505"
+  },
+  {
+    "date": "2026.05.26",
+    "type": "article",
+    "title": "Taskfileを使ってHomebrewを更新を一括で行う",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/b82f03388b485f"
+  },
+  {
+    "date": "2026.05.14",
+    "type": "article",
+    "title": "Tachikawa.any #1 に参加してきたよ #tachikawaany",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n5827284f6f32"
+  },
+  {
+    "date": "2026.04.29",
+    "type": "article",
+    "title": "Composer Scriptsのタイムアウトを回避する方法",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/89d7342b2de2b5"
+  },
+  {
+    "date": "2026.03.29",
+    "type": "article",
+    "title": "Chromeの垂直タブ機能を有効化する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/f1381ed7341574"
+  },
+  {
+    "date": "2026.03.28",
+    "type": "article",
+    "title": "Terminal Night #2 をオンライン視聴した",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/aoz5c03nin09"
+  },
+  {
+    "date": "2026.03.24",
+    "type": "article",
+    "title": "PHPerKaigi 2026に参加してきたよ #phperkaigi",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n5694e757f154"
+  },
+  {
+    "date": "2026.03.14",
+    "type": "article",
+    "title": "#技術書ライブラリー プレオープンデー 見に行ってきた",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/eizdiusr83sw"
+  },
+  {
+    "date": "2026.02.25",
+    "type": "article",
+    "title": "PHPUnitのテストクラスのメソッドの動く順番を調べた（PHPUnit 13対応）",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/6c0e349b5ac14d"
+  },
+  {
+    "date": "2026.02.17",
+    "type": "article",
+    "title": "まだまだコードは読めたし、考えることは出来た",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/hsb47wonawwx"
+  },
+  {
+    "date": "2026.02.01",
+    "type": "article",
+    "title": "SRE Kaigi 2026 に参加してきたよ #srekaigi",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n2c857554726d"
+  },
+  {
+    "date": "2026.01.23",
+    "type": "article",
+    "title": "コマンドを簡略化するためにTaskfileを試す！",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/e8878d576898c7"
+  },
+  {
+    "date": "2026.01.22",
+    "type": "article",
+    "title": "コードはただ消すではなく、キレイに消すことを心がける",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/bbxoa8hf5z91"
+  },
+  {
+    "date": "2025.12.31",
+    "type": "article",
+    "title": "2025年の振り返り",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n4c44fdc6e95f"
+  },
+  {
+    "date": "2025.12.25",
+    "type": "article",
+    "title": "PHP 8.5の array_first、array_last関数の追加から振り返る、配列の「最初と最後」取得術",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/ce8a0792ca0975"
+  },
+  {
+    "date": "2025.12.23",
+    "type": "article",
+    "title": "versitygwとPHPでローカルS3環境を試す",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/43b8fb21c5400e"
+  },
+  {
+    "date": "2025.12.17",
+    "type": "article",
+    "title": "生きたコードを触ろう",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/1sk3nzo5hr0i"
+  },
+  {
+    "date": "2025.12.16",
+    "type": "article",
+    "title": "過度な共通化は危険がいっぱい",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/08wmeasf58o3"
+  },
+  {
+    "date": "2025.12.11",
+    "type": "article",
+    "title": "生成AIを活用することでどれくらい時短になったのか",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/hz801bc7ok16"
+  },
+  {
+    "date": "2025.12.07",
+    "type": "article",
+    "title": "2025年に積んだ本を書いて、年末年始に読み切りたい！って気持ちになる！",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n43653ea38f45"
+  },
+  {
+    "date": "2025.12.04",
+    "type": "article",
+    "title": "【PHP】composer auditの脆弱性のチェックを意図的に無視（ignore）する方法",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/0756795815b50c"
+  },
+  {
+    "date": "2025.12.01",
+    "type": "advent",
+    "title": "1人で何かを書き続ける Advent Calendar 2025",
+    "desc": "1人アドベントカレンダーです",
+    "source": "Adventar",
+    "url": "https://adventar.org/calendars/12514",
+    "featured": false
+  },
+  {
+    "date": "2025.11.09",
+    "type": "article",
+    "title": "Chromeに登場したSplit View（タブ分割表示）機能",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/2ef2e8c8813316"
+  },
+  {
+    "date": "2025.10.27",
+    "type": "article",
+    "title": "Observability Conference Tokyo 2025 に参加してきたよ #o11yconjp",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n018a68cbf1fd"
+  },
+  {
+    "date": "2025.10.06",
+    "type": "article",
+    "title": "Laravel12でmake:configコマンドがしれっと追加された",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/9929f6f579c1ed"
+  },
+  {
+    "date": "2025.09.19",
+    "type": "article",
+    "title": "Platform Engineering Kaigi 2025に参加してきたよ #PEK2025",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n63fa5e31505b"
+  },
+  {
+    "date": "2025.09.14",
+    "type": "article",
+    "title": "Gemini CLIのカスタムコマンドでZennの記事レビュー環境を構築する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/b74972b83fc47d"
+  },
+  {
+    "date": "2025.08.30",
+    "type": "article",
+    "title": "go言語のインストールからHello Worldまで",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/f48b34603b67c1"
+  },
+  {
+    "date": "2025.08.11",
+    "type": "article",
+    "title": "【劇場版】アニメから得た学びを発表会2025に参加してきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n8d61ad811e5d"
+  },
+  {
+    "date": "2025.07.28",
+    "type": "article",
+    "title": "ツールを使わないとダメっていう雰囲気に対する駄文",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n100d870948db"
+  },
+  {
+    "date": "2025.07.26",
+    "type": "article",
+    "title": "PHPDocの@inheritDocと{@inheritDoc}の違いについて",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/d39cdccddc4fba"
+  },
+  {
+    "date": "2025.07.25",
+    "type": "article",
+    "title": "PHP-CS-Fixerにfix --dry-runにcheckっていうショートカットがあった",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/ef2521a8dd53cf"
+  },
+  {
+    "date": "2025.06.29",
+    "type": "article",
+    "title": "PHPカンファレンス2025に参加してきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n61d1ae807ee3"
+  },
+  {
+    "date": "2025.06.22",
+    "type": "article",
+    "title": "Laravelのルーティングでオプショナルパラメータと条件指定を組み合わせた時の挙動",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/7adb0cdc533ded"
+  },
+  {
+    "date": "2025.06.01",
+    "type": "article",
+    "title": "PHPカンファレンス新潟2025に参加してきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n0901adea7bd8"
+  },
+  {
+    "date": "2025.05.25",
+    "type": "article",
+    "title": "Laravel Arrクラスを使って型指定で値を取得する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/0d23a62444cbf3"
+  },
+  {
+    "date": "2025.05.11",
+    "type": "article",
+    "title": "生成AI乱立した時代に技術記事を書くモチベーションはどこにあるのか",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n2f3e21117eef"
+  },
+  {
+    "date": "2025.04.27",
+    "type": "article",
+    "title": "NativePHP for desktop が正式リリースしたのでインストールして少し触った",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/8802b28f23e73c"
+  },
+  {
+    "date": "2025.03.29",
+    "type": "article",
+    "title": "Laravel11以降のミドルウェアの設定の書き方",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/86222755fb7168"
+  },
+  {
+    "date": "2025.03.24",
+    "type": "article",
+    "title": "PHPerKaigi2025に参加してきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n2c6bba57324f"
+  },
+  {
+    "date": "2025.03.09",
+    "type": "article",
+    "title": "きのこカンファレンスの不参加レポート",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/ovdhten947hm"
+  },
+  {
+    "date": "2025.02.25",
+    "type": "interview",
+    "title": "新たな挑戦を後押しするエンジニアカルチャーが書籍出版も！？その執筆工程とは",
+    "desc": "",
+    "source": "",
+    "url": "https://vivivi.kaonavi.jp/articles/technical-book_250225/",
+    "featured": false
+  },
+  {
+    "date": "2025.02.24",
+    "type": "article",
+    "title": "Rectorを使って返す型にvoidを付ける",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/07d3e77a1a7146"
+  },
+  {
+    "date": "2025.02.23",
+    "type": "article",
+    "title": "PHPカンファレンス名古屋2025で初登壇してきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nb4da049252d2"
+  },
+  {
+    "date": "2025.02.22",
+    "type": "talk",
+    "title": "不要コード削除のススメ",
+    "desc": "PHPカンファレンス名古屋2025 登壇資料",
+    "source": "Docswell",
+    "url": "https://www.docswell.com/s/naopusyu/KYD7W3-unused-code-cleanup",
+    "featured": true
+  },
+  {
+    "date": "2025.01.27",
+    "type": "article",
+    "title": "SRE Kaigi 2025 に参加したよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n0d40b207e767"
+  },
+  {
+    "date": "2025.01.19",
+    "type": "article",
+    "title": "Gemini APIを触ってみる会",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/799dd101646d79"
+  },
+  {
+    "date": "2024.12.30",
+    "type": "article",
+    "title": "2024年の振り返り",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n0e704af8e966"
+  },
+  {
+    "date": "2024.12.25",
+    "type": "article",
+    "title": "Laravel 11 Artisanコマンド早見表：117個のリンク集",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/19eba60153bd60"
+  },
+  {
+    "date": "2024.12.25",
+    "type": "article",
+    "title": "Laravel11 viewコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/e3cf9f483740ed"
+  },
+  {
+    "date": "2024.12.24",
+    "type": "article",
+    "title": "PHP8.4 readonlyプロパティの動きが少し変わっていた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/7b1b4263e44897"
+  },
+  {
+    "date": "2024.12.24",
+    "type": "article",
+    "title": "Laravel11 testコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/a69e875d5ddae4"
+  },
+  {
+    "date": "2024.12.23",
+    "type": "article",
+    "title": "Laravel11 storageコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/486cd73a137579"
+  },
+  {
+    "date": "2024.12.22",
+    "type": "article",
+    "title": "Laravel11 serveコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/4bc2520ac0e2fe"
+  },
+  {
+    "date": "2024.12.22",
+    "type": "article",
+    "title": "PHP カンファレンス 2024に行ってきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n78576ef2e446"
+  },
+  {
+    "date": "2024.12.21",
+    "type": "article",
+    "title": "Laravel11 scheduleコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/de4ada4f37846a"
+  },
+  {
+    "date": "2024.12.21",
+    "type": "article",
+    "title": "記事を書くために実践している4つのこと",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n3e3333528a0a"
+  },
+  {
+    "date": "2024.12.20",
+    "type": "article",
+    "title": "Laravel11 routeコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/056007cbf0d8f4"
+  },
+  {
+    "date": "2024.12.19",
+    "type": "article",
+    "title": "Laravel11 queueコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/8749fef79ffe6d"
+  },
+  {
+    "date": "2024.12.18",
+    "type": "article",
+    "title": "Laravel11 pailコマンド/sailコマンド/tinkerコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/8676ed75580661"
+  },
+  {
+    "date": "2024.12.17",
+    "type": "article",
+    "title": "Laravel11 optimizeコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/819dd01482d731"
+  },
+  {
+    "date": "2024.12.16",
+    "type": "article",
+    "title": "Laravel11 modelコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/5cd70fa3e77c30"
+  },
+  {
+    "date": "2024.12.15",
+    "type": "article",
+    "title": "Laravel11 migrateコマンド/schemaコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/5a1daf6a540fe7"
+  },
+  {
+    "date": "2024.12.14",
+    "type": "article",
+    "title": "Laravel11 langコマンド/stubコマンド/vendorコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/e3c73a5ae1ec07"
+  },
+  {
+    "date": "2024.12.13",
+    "type": "article",
+    "title": "Laravel11 keyコマンド/packageコマンド/clear-compiledコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/aab0de9f5ed7c9"
+  },
+  {
+    "date": "2024.12.12",
+    "type": "article",
+    "title": "Laravel11 installコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/52925a37d9db57"
+  },
+  {
+    "date": "2024.12.11",
+    "type": "article",
+    "title": "Laravel11 inspireコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/9757d43bf9f0d7"
+  },
+  {
+    "date": "2024.12.10",
+    "type": "article",
+    "title": "Laravel11 eventコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/923e368303211f"
+  },
+  {
+    "date": "2024.12.09",
+    "type": "article",
+    "title": "Laravel11 envコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/6e155abcd8c1c8"
+  },
+  {
+    "date": "2024.12.08",
+    "type": "article",
+    "title": "Laravel11 downコマンド/upコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/0d195144e66100"
+  },
+  {
+    "date": "2024.12.07",
+    "type": "article",
+    "title": "Laravel11 dbコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/e0a0180e3c4c40"
+  },
+  {
+    "date": "2024.12.06",
+    "type": "article",
+    "title": "Laravel11 フレームワークのconfig読み込みを無効化する手段",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/da473a0a7fdcaa"
+  },
+  {
+    "date": "2024.12.06",
+    "type": "article",
+    "title": "Laravel11 configコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/a3773bf55781f6"
+  },
+  {
+    "date": "2024.12.05",
+    "type": "article",
+    "title": "Laravel11 completionコマンド/helpコマンド/listコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/793d51eafa1d26"
+  },
+  {
+    "date": "2024.12.04",
+    "type": "article",
+    "title": "Composerパッケージを作って公開までの手順",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/eca328716d2442"
+  },
+  {
+    "date": "2024.12.04",
+    "type": "article",
+    "title": "Laravel11 channelコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/7e44411463604a"
+  },
+  {
+    "date": "2024.12.03",
+    "type": "article",
+    "title": "Laravel11 cacheコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/1c28e4dad09b9a"
+  },
+  {
+    "date": "2024.12.03",
+    "type": "writing",
+    "title": "TECHNICAL MASTER はじめてのPHP エンジニア入門編",
+    "desc": "共著で執筆しました",
+    "source": "",
+    "url": "https://www.shuwasystem.co.jp/book/9784798073224.html",
+    "featured": true
+  },
+  {
+    "date": "2024.12.02",
+    "type": "article",
+    "title": "Laravel11 authコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/1b481506016ffa"
+  },
+  {
+    "date": "2024.12.01",
+    "type": "advent",
+    "title": "Laravel11にあるArtisanコマンドを全部調べる Advent Calendar 2024",
+    "desc": "1人アドベントカレンダーです",
+    "source": "Adventar",
+    "url": "https://adventar.org/calendars/10674",
+    "featured": false
+  },
+  {
+    "date": "2024.12.01",
+    "type": "article",
+    "title": "Laravel11 aboutコマンド/docsコマンド",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/0ad194b023398c"
+  },
+  {
+    "date": "2024.11.14",
+    "type": "article",
+    "title": "Laravel 特定の環境でコマンドの実行を止める",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/98ca9732f5c700"
+  },
+  {
+    "date": "2024.10.28",
+    "type": "article",
+    "title": "「プログラムを読む技術」を読んだ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n37f48ea2a137"
+  },
+  {
+    "date": "2024.10.21",
+    "type": "article",
+    "title": "symfony/consoleで少しコマンドらしいツールを作る",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/af395243700fb4"
+  },
+  {
+    "date": "2024.09.22",
+    "type": "article",
+    "title": "phpunit-snapshot-assertionsが作るスナップショットを拡張して日本語のUnicode変換を回避する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/e41747400ff5fe"
+  },
+  {
+    "date": "2024.08.26",
+    "type": "article",
+    "title": "フロントエンドカンファレンス北海道2024にオンラインで参加した",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nd6bbf6ac8851"
+  },
+  {
+    "date": "2024.08.24",
+    "type": "article",
+    "title": "PHPでスナップショットテストをやってみる",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/a52403c21d67f5"
+  },
+  {
+    "date": "2024.07.31",
+    "type": "talk",
+    "title": "ソースコードは、 上から消すか、下から消すか",
+    "source": "Docswell",
+    "url": "https://www.docswell.com/s/naopusyu/K6VMR9-remove_code_top_or_bottom"
+  },
+  {
+    "date": "2024.07.23",
+    "type": "article",
+    "title": "脅迫駆動開発",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/zdri6vf8eut4"
+  },
+  {
+    "date": "2024.07.13",
+    "type": "article",
+    "title": "大吉祥寺.pmに行ってきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n9c93f6eb8630"
+  },
+  {
+    "date": "2024.07.01",
+    "type": "article",
+    "title": "Composer Scriptsのphpと@phpの違い",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/7a770e09e06a84"
+  },
+  {
+    "date": "2024.06.14",
+    "type": "article",
+    "title": "Laravel localeの取得と設定する方法",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/f1da40a4f7ac25"
+  },
+  {
+    "date": "2024.05.10",
+    "type": "article",
+    "title": "Laravelのサービスコンテナをもっと使いこなしてみる！ bindメソッドのクロージャに引数を指定してみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/9b111b42f7e12e"
+  },
+  {
+    "date": "2024.04.18",
+    "type": "talk",
+    "title": "技術記事を書いたらLaravelにコントリビュートできた話",
+    "source": "Docswell",
+    "url": "https://www.docswell.com/s/naopusyu/Z7VX9D-laravel-contribute"
+  },
+  {
+    "date": "2024.04.18",
+    "type": "article",
+    "title": "開発を捗らせる施策",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/tbwt9zmd56t3"
+  },
+  {
+    "date": "2024.04.17",
+    "type": "article",
+    "title": "Laravel database/seeders以外にSeederクラスを配置して実行する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/ecce9dafa38408"
+  },
+  {
+    "date": "2024.04.08",
+    "type": "article",
+    "title": "開発の進め方ってどうやって学んだ？",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/werhte2r0k77"
+  },
+  {
+    "date": "2024.04.06",
+    "type": "article",
+    "title": "Laravel 10から11に上げた時のconfigの扱いにご注意ください",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/d7cb654c3f262a"
+  },
+  {
+    "date": "2024.03.11",
+    "type": "article",
+    "title": "Laravel11にあるmake:xxxコマンドを全部調べた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/7f09d4856b6c52"
+  },
+  {
+    "date": "2024.03.09",
+    "type": "article",
+    "title": "PHPerKaigi 2024に現地に行ってきただけ",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/me720i21dzki"
+  },
+  {
+    "date": "2024.02.11",
+    "type": "article",
+    "title": "PHPカンファレンス関西2024に参加してきた",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n8c263513441a"
+  },
+  {
+    "date": "2024.02.09",
+    "type": "article",
+    "title": "思想的負債、組織的負債",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/b31dshens08z"
+  },
+  {
+    "date": "2024.02.06",
+    "type": "article",
+    "title": "Pestを使ってアーキテクチャテストをやってみる",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/552173ec11f929"
+  },
+  {
+    "date": "2024.01.24",
+    "type": "article",
+    "title": "コードを消すためにテストを書く",
+    "source": "しずかなインターネット",
+    "url": "https://sizu.me/naopusyu/posts/6v5ivhx7sn39"
+  },
+  {
+    "date": "2024.01.17",
+    "type": "article",
+    "title": "Laravelのoptionalへルパ関数が便利なことに気がついた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/89f8e34097e676"
+  },
+  {
+    "date": "2024.01.15",
+    "type": "article",
+    "title": "PHPカンファレンス北海道2024 にオンラインで参加した",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/ne5ad6be30c19"
+  },
+  {
+    "date": "2023.12.29",
+    "type": "article",
+    "title": "2023年の振り返り",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nc33352d4a937"
+  },
+  {
+    "date": "2023.12.24",
+    "type": "article",
+    "title": "2023年に買ってよかったデスク周りのもの",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nc8f7f158d6db"
+  },
+  {
+    "date": "2023.12.19",
+    "type": "article",
+    "title": "アウトプットは小さいことから始めよう",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/a66c7c05f4c66c"
+  },
+  {
+    "date": "2023.12.12",
+    "type": "article",
+    "title": "ドキュメントの修正から始めるOSS活動",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/f0562d0d9a04d2"
+  },
+  {
+    "date": "2023.12.04",
+    "type": "article",
+    "title": "不要なコードを見極めて削除するポイント",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/03faf2fd7a59d8"
+  },
+  {
+    "date": "2023.12.02",
+    "type": "article",
+    "title": "Laravelで単一テーブル継承の実装を試してみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/78946fd5f9ed41"
+  },
+  {
+    "date": "2023.11.14",
+    "type": "article",
+    "title": "PHPUnit9のデータプロバイダメソッドに引数の指定ができるぞ！(でも、PHPUnit10では非推奨、PHPUnit11以降は使えない)",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/db1a78478ef402"
+  },
+  {
+    "date": "2023.11.14",
+    "type": "article",
+    "title": "PHPStan array shapes記法で空配列を表現できることに気づいた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/41228c415fedbc"
+  },
+  {
+    "date": "2023.11.12",
+    "type": "article",
+    "title": "LaravelのSleepクラスって何者だ！？",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/8de459c94e7d73"
+  },
+  {
+    "date": "2023.10.29",
+    "type": "article",
+    "title": "LaravelでN + 1を検知した際にログファイルに出力する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/6e93aa9b0b277b"
+  },
+  {
+    "date": "2023.10.09",
+    "type": "article",
+    "title": "PHP カンファレンス 2023に行ってきたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nfdeefdfaaa67"
+  },
+  {
+    "date": "2023.09.24",
+    "type": "article",
+    "title": "Laravelのルート名にプレフィックスを付ける",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/3699bbf730a84f"
+  },
+  {
+    "date": "2023.09.14",
+    "type": "article",
+    "title": "Laravelのファサードでパーシャルモックを使う",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/487d2e7792adc4"
+  },
+  {
+    "date": "2023.08.21",
+    "type": "article",
+    "title": "デュアルキーボードはじめました",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nb0b34291728a"
+  },
+  {
+    "date": "2023.08.20",
+    "type": "article",
+    "title": "Node.jsでHello World",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/0bb946cad938c4"
+  },
+  {
+    "date": "2023.08.10",
+    "type": "article",
+    "title": "Laravel Seederクラスと対話して任意の値を渡す",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/559f91c8b72046"
+  },
+  {
+    "date": "2023.07.25",
+    "type": "article",
+    "title": "PHP_CodeSnifferのカスタムルールのテストを書くよ",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/2a9fe7f049d5dc"
+  },
+  {
+    "date": "2023.06.24",
+    "type": "article",
+    "title": "Laravelのinspireコマンドを使えなくする",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/38b386b007cbae"
+  },
+  {
+    "date": "2023.06.14",
+    "type": "article",
+    "title": "ElixirでHello World",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/4c83d5746fe491"
+  },
+  {
+    "date": "2023.06.09",
+    "type": "article",
+    "title": "LaravelのViewに渡した値をMiddlewareで書き換える摩訶不思議なコード",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/8fbf16c4dcc55f"
+  },
+  {
+    "date": "2023.06.05",
+    "type": "article",
+    "title": "PHPStanのBaselineってPHPファイルで作れるらしいね",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/9f126fa76ed208"
+  },
+  {
+    "date": "2023.05.25",
+    "type": "article",
+    "title": "「プログラマー脳」を読んだ感想",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n874933c31084"
+  },
+  {
+    "date": "2023.05.20",
+    "type": "article",
+    "title": "PHP_CodeSnifferを使い倒すためにカスタムルールを作ってみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/57764947432c50"
+  },
+  {
+    "date": "2023.05.16",
+    "type": "project",
+    "title": "phpcs-custom-rules",
+    "desc": "Composerで導入できる、PHP_CodeSnifferのカスタムルール集",
+    "source": "GitHub",
+    "url": "https://github.com/naopusyu/phpcs-custom-rules",
+    "featured": false
+  },
+  {
+    "date": "2023.05.14",
+    "type": "article",
+    "title": "ZigでHello World",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/3d824d054e648e"
+  },
+  {
+    "date": "2023.04.28",
+    "type": "article",
+    "title": "Laravel 名前付きルートのちょっとした発見",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/172e60b8b2a691"
+  },
+  {
+    "date": "2023.04.17",
+    "type": "article",
+    "title": "Laravel FormRequestクラスのauthorizeメソッドで何もしないなら実はtrueを返す必要がなくなっていたお話",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/fa4fdaf7d12dab"
+  },
+  {
+    "date": "2023.03.26",
+    "type": "article",
+    "title": "PHPerKaigi 2023 不参加でも楽しんだ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n64cf00efa30f"
+  },
+  {
+    "date": "2023.03.23",
+    "type": "article",
+    "title": "RustでHello World",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/7770418150d7a1"
+  },
+  {
+    "date": "2023.02.28",
+    "type": "article",
+    "title": "Laravel10でlangディレクトリが消えたけど、既存のLaravelプロジェクトで動くか確認した",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/62f69dbd596807"
+  },
+  {
+    "date": "2023.02.04",
+    "type": "article",
+    "title": "良い感じのデスク環境が出来た",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n8cfae9f8caff"
+  },
+  {
+    "date": "2023.01.11",
+    "type": "article",
+    "title": "Laravel マイグレーションコマンド まとめ",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/ac9b32191fe8fd"
+  },
+  {
+    "date": "2022.12.28",
+    "type": "article",
+    "title": "2022年の振り返り",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n514fb5299f07"
+  },
+  {
+    "date": "2022.12.17",
+    "type": "article",
+    "title": "子育てエンジニアのとある1日",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n6b7d8c6e984a"
+  },
+  {
+    "date": "2022.12.13",
+    "type": "article",
+    "title": "リリース前の Laravel 10をインストールしてみるぞ！",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/82caffc1cf6a44"
+  },
+  {
+    "date": "2022.12.03",
+    "type": "article",
+    "title": "Composerコマンドを使ってパッケージの脆弱性をチェックする",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/64beb2e676cace"
+  },
+  {
+    "date": "2022.11.27",
+    "type": "article",
+    "title": "「技術書」の読書術を読みました",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/nf05e47e0c28e"
+  },
+  {
+    "date": "2022.11.19",
+    "type": "article",
+    "title": "PHPUnitのテストクラスのメソッドの動く順番を調べた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/42d393c1c1b4bc"
+  },
+  {
+    "date": "2022.10.28",
+    "type": "article",
+    "title": "Laravel Requestクラスから型を指定してデータを取得する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/000168b0db4d43"
+  },
+  {
+    "date": "2022.09.27",
+    "type": "article",
+    "title": "PHPカンファレンス2022に参加した感想",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n5a324b63614e"
+  },
+  {
+    "date": "2022.09.14",
+    "type": "article",
+    "title": "PHPUnitでprivateのメソッド、プロパティのテストを書く",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/b8b256716d571e"
+  },
+  {
+    "date": "2022.09.13",
+    "type": "article",
+    "title": "Gitマージでdry-runをやってみる",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/4b73bed8f8de4c"
+  },
+  {
+    "date": "2022.08.29",
+    "type": "article",
+    "title": "Laravelのバージョンをあげるためにやっていること",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/444d1bbcb6d664"
+  },
+  {
+    "date": "2022.07.27",
+    "type": "article",
+    "title": "PHPからS3へのファイルアップロードをLocalStackを使ってやってみる",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/b2447fcefc76ed"
+  },
+  {
+    "date": "2022.06.29",
+    "type": "article",
+    "title": "composer.lockのcontent-hashがコンフリクトした時の解消方法",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/d4fd2d9ceccf9e"
+  },
+  {
+    "date": "2022.05.27",
+    "type": "article",
+    "title": "Laravel マイグレーションの実行クエリを見たい",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/c2436e50db8f2a"
+  },
+  {
+    "date": "2022.04.10",
+    "type": "article",
+    "title": "PHPerKaigi 2022 スライドまとめ",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/9b495b2759af5e"
+  },
+  {
+    "date": "2022.03.29",
+    "type": "article",
+    "title": "Laravel Eloquent ORMのちょっとした小ネタ",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/9a3d108ad0f66b"
+  },
+  {
+    "date": "2022.03.27",
+    "type": "article",
+    "title": "Laravelのモデルファクトリ 新旧が共存することが可能か検証してみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/e3e8d010c4e245"
+  },
+  {
+    "date": "2022.03.01",
+    "type": "article",
+    "title": "Laravel9でresources/langディレクトリを移動しないで使えるか検証してみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/35d6fccc884f27"
+  },
+  {
+    "date": "2022.02.17",
+    "type": "article",
+    "title": "Laravel9でSeederにNamespaceを付けないで動くか検証してみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/72dc44dd5468aa"
+  },
+  {
+    "date": "2022.02.01",
+    "type": "article",
+    "title": "PHPのバージョンを上げるためにやってきたこと",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/0ce899efb98f36"
+  },
+  {
+    "date": "2022.01.19",
+    "type": "article",
+    "title": "「要領がよくないと思い込んでいる人のための仕事術図鑑」って本を読んでみたよ",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n693ffe8410d8"
+  },
+  {
+    "date": "2021.12.28",
+    "type": "article",
+    "title": "2021年の振り返り",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n2faa213994f7"
+  },
+  {
+    "date": "2021.12.18",
+    "type": "article",
+    "title": "自分の記事をX（旧Twitter）にメンション付きでシェアする",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/54217bc4b41cb1"
+  },
+  {
+    "date": "2021.12.10",
+    "type": "article",
+    "title": "PHP8.1が出たのでmyclabs/php-enumから列挙型(Enum)に置き換えが出来るか試してみた",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/3721b99e0e30cd"
+  },
+  {
+    "date": "2021.12.04",
+    "type": "article",
+    "title": "Laravel8に上げるときにモデルファクトリのツライ修正をRectorを使って乗り越える",
+    "source": "Zenn",
+    "url": "https://zenn.dev/kaonavi/articles/cc68a0aa827bca"
+  },
+  {
+    "date": "2021.11.06",
+    "type": "article",
+    "title": "Composerの依存パッケージを削除する",
+    "source": "Zenn",
+    "url": "https://zenn.dev/naopusyu/articles/d267e8292b80b6"
+  },
+  {
+    "date": "2021.09.09",
+    "type": "article",
+    "title": "男性エンジニアが育休を取った話",
+    "source": "note",
+    "url": "https://note.com/naopusyu/n/n95d585272628"
+  }
+]
