@@ -1,8 +1,6 @@
 ---
 import '../styles/global.css'
 
-import works    from '../data/works.json'
-
 const links = [
   { label: 'Zenn', url: 'https://zenn.dev/naopusyu' },
   { label: 'note', url: 'https://note.com/naopusyu' },
@@ -22,13 +20,20 @@ const links = [
 const picks = [
   { type: 'article', source: 'しずかなインターネット', title: '個人サイトで使った技術の話', url: 'https://sizu.me/naopusyu/posts/1n61vdbknoi4' },
   { type: 'article', source: 'Zenn', title: 'PHPのバージョンを上げるためにやってきたこと', url: 'https://zenn.dev/naopusyu/articles/0ce899efb98f36' },
-  { type: 'article', source: 'Zenn', title: 'PHP_CodeSnifferを使い倒すためにカスタムルールを作ってみた', url: 'https://zenn.dev/naopusyu/articles/57764947432c50' },
   { type: 'article', source: 'Qiita', title: '改めて理解するPHPのEnum', url: 'https://qiita.com/naopusyu/items/9c81e889a5b24a96d24d' },
   { type: 'article', source: 'Qiita', title: 'PHP 8.1から8.6までのreadonlyの進化の歴史', url: 'https://qiita.com/naopusyu/items/38617efe0f80f6adc1bf' },
   { type: 'talk', source: 'ドクセル', title: '技術記事を書いたらLaravelにコントリビュートできた話', url: 'https://www.docswell.com/s/naopusyu/Z7VX9D-laravel-contribute' },
   { type: 'article', source: 'note', title: 'イベントの不参加レポートは私のアイデンティティ', url: 'https://note.com/naopusyu/n/nc248da4e9d71' },
   { type: 'article', source: 'note', title: 'あなたのアウトプットのキッカケ、何ですか？', url: 'https://note.com/naopusyu/n/nd7d452aa5b68' },
   { type: 'article', source: 'note', title: '記事を書くために実践している4つのこと', url: 'https://note.com/naopusyu/n/n3e3333528a0a' },
+]
+
+const works = [
+  { type: 'project', title: 'Choco Mint Rain', desc: '開いているWebページに、ワンクリックでチョコミントを降らせるChrome拡張機能', url: 'https://github.com/naopusyu/choco-mint-rain' },
+  { type: 'project', title: 'phpcs-custom-rules', desc: 'PHP_CodeSnifferのカスタムルール', url: 'https://github.com/naopusyu/phpcs-custom-rules' },
+  { type: 'talk', title: '不要コード削除のススメ', desc: 'PHPカンファレンス名古屋2025 登壇資料', url: 'https://www.docswell.com/s/naopusyu/KYD7W3-unused-code-cleanup' },
+  { type: 'writing', title: 'TECHNICAL MASTER はじめてのPHP エンジニア入門編', desc: '共著で執筆', url: 'https://www.shuwasystem.co.jp/book/9784798073224.html' },
+  { type: 'advent', title: 'Laravel11にあるArtisanコマンドを全部調べる Advent Calendar 2024', desc: '1人で書いたアドベントカレンダー', url: 'https://adventar.org/calendars/10674' },
 ]
 
 const badgeLabel: Record<string, string> = {
@@ -41,9 +46,6 @@ const badgeLabel: Record<string, string> = {
 }
 
 const getBadgeLabel = (type: string) => Object.hasOwn(badgeLabel, type) ? badgeLabel[type] : type
-
-const featured = works.filter(o => o.featured)
-  .sort((a, b) => b.date.localeCompare(a.date)) // 日付降順
 ---
 
 <html lang="ja">
@@ -85,7 +87,7 @@ const featured = works.filter(o => o.featured)
 <section>
   <p class="section-label">WORKS</p>
   <div class="works-list">
-  {featured.map(w => (
+  {works.map(w => (
     <a class="work-item" href={w.url} target="_blank" rel="noopener">
       <div>
         <p class={`work-type work-type-${w.type}`}>{getBadgeLabel(w.type)}</p>
