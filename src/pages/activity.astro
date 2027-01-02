@@ -5,6 +5,15 @@ import activityData from '../data/activity.json'
 const activities = [...activityData]
   .sort((a, b) => b.date.localeCompare(a.date))
 const years = [...new Set(activities.map(activity => activity.date.slice(0, 4)))]
+
+const badgeLabels = new Map([
+  ['article', '記事'],
+  ['talk', 'スライド'],
+  ['writing', '執筆'],
+  ['interview', 'インタビュー'],
+  ['advent', 'アドベントカレンダー'],
+  ['project', '個人開発'],
+])
 ---
 
 <html lang="ja">
@@ -43,7 +52,10 @@ const years = [...new Set(activities.map(activity => activity.date.slice(0, 4)))
           {items.map(a => (
             <a class="activity-row" href={a.url} target="_blank" rel="noopener">
               <span class="activity-date">{a.date.slice(5)}</span>
-              <span class="activity-source">{a.source}</span>
+              <span class="activity-meta">
+                <span class={`badge badge-${a.type}`}>{badgeLabels.get(a.type) ?? a.type}</span>
+                {a.source && <span class="activity-source">{a.source}</span>}
+              </span>
               <span class="activity-title">{a.title}</span>
               <span class="activity-arrow" aria-hidden="true">↗</span>
             </a>
