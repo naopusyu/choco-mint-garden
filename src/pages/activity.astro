@@ -1,0 +1,63 @@
+---
+import '../styles/global.css'
+import activityData from '../data/activity.json'
+
+const activities = [...activityData]
+  .sort((a, b) => b.date.localeCompare(a.date))
+const years = [...new Set(activities.map(activity => activity.date.slice(0, 4)))]
+---
+
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="Activity | Choco Mint Garden">
+  <meta property="og:image" content="https://choco-mint.garden/ogp-activity.png">
+  <meta property="og:url" content="https://choco-mint.garden/activity">
+  <meta property="og:description" content="チョコミントが好きなエンジニア・なおの記事、登壇、執筆、個人開発などの活動一覧">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Activity | Choco Mint Garden</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Shippori+Mincho:wght@500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+<div class="wrap">
+  <header class="header">
+    <a class="nav-back" href="/">Choco Mint Garden</a>
+    <p class="header-tag">ACTIVITY</p>
+  </header>
+  <section>
+    <p class="activity-total">全{activities.length}件</p>
+
+    <nav class="year-jump">
+      {years.map(y => <a href={`#y${y}`}>{y}</a>)}
+    </nav>
+
+    {years.map(y => {
+      const items = activities.filter(a => a.date.startsWith(y))
+      return (
+        <div class="year-group" id={`y${y}`}>
+          <h2 class="year-heading">{y}<span class="year-count">{items.length}</span></h2>
+          {items.map(a => (
+            <a class="activity-row" href={a.url} target="_blank" rel="noopener">
+              <span class="activity-date">{a.date.slice(5)}</span>
+              <span class="activity-source">{a.source}</span>
+              <span class="activity-title">{a.title}</span>
+              <span class="activity-arrow" aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      )
+    })}
+  </section>
+
+<footer>
+  <span>© 2026 Sunao Yada</span>
+</footer>
+
+</div>
+
+</body>
+</html>
