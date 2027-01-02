@@ -275,7 +275,7 @@ footer {
 }
 
 .header-link:hover {
-  background: var(--mint);
-  border-color: var(--mint);
+  background: color-mix(in srgb, var(--mint) 22%, var(--choco));
+  border-color: color-mix(in srgb, var(--mint) 45%, var(--choco));
   color: var(--text);
 }
